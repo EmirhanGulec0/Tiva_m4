@@ -40,7 +40,9 @@ UART0 over the LaunchPad's USB port, 9600 baud, 8N1. Each packet from the PC end
 
 ### Desktop app
 
-A Windows app made in SharpDevelop (C#) sends the time and text and shows the temperature.
+A Windows app made in SharpDevelop (C#) through AI-assisted development. It sends the time and text and shows the temperature. The code is in [`desktop-app/MainForm.cs`](desktop-app/MainForm.cs).
+
+To build it, create a Windows Forms project named `Tm4cUart` in SharpDevelop and replace the contents of its `MainForm.cs` with this file. The project template provides the other files.
 
 <p align="center"><img src="docs/uart-desktop-app.png" alt="TM4C UART desktop app: time, data and temperature"></p>
 
